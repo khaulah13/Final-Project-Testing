@@ -1,0 +1,5 @@
+| No    | Date      | Activity                                                          | Pic         | Description                                                                                          |
+| :---- | :-------- | :---------------------------------------------------------------- | :---------- | :--------------------------------------------------------------------------------------------------- |
+| 1     | 9/12/2026 | Identifying test scenarios for White Box and Black Box Testing    | All Members |                                                                                                      |
+| 2     | 9/12/2026 | Preparing test cases based on the identified features and modules | All Members | https://docs.google.com/spreadsheets/d/14L8miQKBc79xzk4OOkWxt6A54SvEu0nyh-J3GTf7guU/edit?usp=sharing |
+| 3     | 9/12/2026 | Reviewing and organizing test cases before testing                | All Members |                                                                                                      |
