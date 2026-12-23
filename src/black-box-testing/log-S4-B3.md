@@ -1,0 +1,18 @@
+| Command                     | Target                                                                                                                                        | Value                  |
+| :-------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------- |
+| open                        | http://readsphere.com:8000/logout                                                                                                             |                        |
+| open                        | http://readsphere.com:8000/login                                                                                                              |                        |
+| type                        | id=email                                                                                                                                      | info@pelitalibrary.com |
+| type                        | id=password                                                                                                                                   | READ_56054406_SPHERE   |
+| clickAndWait                | xpath=//button[normalize-space()='Sign in']                                                                                                   |                        |
+| verifyElementPresent        | xpath=//p[normalize-space()='TOTAL STUDENTS']                                                                                                 |                        |
+| open                        | http://pelita.readsphere.com:8000/admin/return                                                                                                |                        |
+| verifyXpathCount            | //tr[td[1][normalize-space()='Siti Aminah'] and td[4][normalize-space()='Laskar Pelangi (Revisi)']]                                           | 1                      |
+| clickAndWait                | xpath=//tr[td[1][normalize-space()='Siti Aminah'] and td[4][normalize-space()='Laskar Pelangi (Revisi)']]//button[normalize-space()='Return'] |                        |
+| verifyTextPresent           | The borrowed book record has been deleted.                                                                                                    |                        |
+| verifyXpathCount            | //tr[td[1][normalize-space()='Siti Aminah'] and td[4][normalize-space()='Laskar Pelangi (Revisi)']]                                           | 0                      |
+| verifyElementPresent        | xpath=//tr[td[2][normalize-space()='Siti Aminah'] and td[3][normalize-space()='Laskar Pelangi (Revisi)']]                                     |                        |
+| captureEntirePageScreenshot | S4-B3-return.png                                                                                                                              |                        |
+| open                        | http://pelita.readsphere.com:8000/admin/borrow                                                                                                |                        |
+| verifyText                  | xpath=//tr[td[1][normalize-space()='Laskar Pelangi (Revisi)']]/td[4]                                                                          | regexp:^\s*5\s*$       |
+| captureEntirePageScreenshot | S4-B3-borrow.png                                                                                                                              |                        |
